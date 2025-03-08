@@ -1,4 +1,6 @@
-# 
+# What is streamlit?
+
+Streamlit is an open-source Python library that allows users to create interactive and user-friendly web applications for data science and machine learning with minimal code. It is designed for simplicity, enabling data scientists and developers to quickly turn Python scripts into shareable web apps.
 
 ## 1. How alive is the project?
 
