@@ -14,5 +14,25 @@ The first candidate issue is classified as an **enhancement** and marked as a **
 
 ## Candidate Issues 2  
 
+
+The first candidate issue is classified as a new feature and is related to the already existing container component. It is related to a styling parameter for the container component, in order to enable it to have a background color which is set by an input parameter from the user. It uses styling elements from the markdown components and has to apply the background color to all the elements which are created inside the container.
+
+🔗 **GitHub Issue:** [Streamlit Issue #10531](https://github.com/streamlit/streamlit/issues/10531)  
+
+👤 **Assignees:** Duarte Cardoso
+
+📄 **Detailed Description:** 
+Summary:
+Add a way for containers to have a background color.
+Why?
+
+Some use cases that come to mind:
+    Creating a dashboard look with white cards on top of a gray background.
+    Callouts with more colors than what st.warning/st.info/st.success/st.error offer.
+    Highlighting a section of the app.
+
+How?
+One complication is that we need to make charts have the same background color as the container. Currently, they are simply getting set to the background color defined in the theme.
+
 ## Candidate Issues 3  
 
