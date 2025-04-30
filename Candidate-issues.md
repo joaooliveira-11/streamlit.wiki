@@ -10,7 +10,17 @@ The first candidate issue is classified as an **enhancement** and marked as a **
 
 👤 **Assignees:** João Oliveira  
 
-📄 **Detailed Description:** TODO
+📄 **Detailed Description:**
+Summary:
+Add a way to allow the same widget to be placed in the main and sidebar area without duplicate errors.
+Why?
+
+Some use cases that come to mind:
+    Creating the same button in both locations, for example with the same label.
+    Reusing existing widgets without the need to manually assign unique keys.
+
+How?
+To address this issue, the location of the element needs to be added to the calculation of the internal ID.
 
 ## Candidate Issues 2  
 
