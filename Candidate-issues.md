@@ -44,5 +44,21 @@ Some use cases that come to mind:
 How?
 One complication is that we need to make charts have the same background color as the container. Currently, they are simply getting set to the background color defined in the theme.
 
-## Candidate Issues 3  
+## Candidate Issue 3
+
+The third candidate issue is classified as an **bug** and marked as a **good first issue**. Is related to the `date_input` widget in Streamlit, which allows users to select a date range. The bug appears when a date range is preselected, and the user hovers over dates within that range. While the hover state applies a red background for visual feedback, the text remains black, resulting in poor contrast and reduced readability, in the light theme.
+
+🔗 **GitHub Issue:** [Streamlit Issue #10929](https://github.com/streamlit/streamlit/issues/10929)  
+
+👤 **Assignees:** Bernardo Gonçalves.
+
+📄 **Detailed Description:**
+Summary:
+Fix a contrast issue in the `st.date_input` widget where, in the light theme, hovering over dates in a preselected range results in poor readability due to low contrast between the red background and black text.
+Why?
+
+When users hover over dates within a selected range, the background color turns red to indicate interaction. However, in the light theme, the text color remains black, leading to low contrast and making the date difficult to read. This impacts both usability and accessibility, particularly for users with visual impairments or color sensitivity.
+
+How?
+To address this issue, the hover state styling should be updated so that the text color adapts appropriately when the background turns red in the light theme
 
