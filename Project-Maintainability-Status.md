@@ -53,7 +53,7 @@ Community support was a major strength in the project experience. Most interacti
 
 **Suggestions for Improvement:**
 - Establish clearer response expectations for pending discussions.
-- Introduce triaging labels to indicate priority and status of community queries or pull requests.
+- Introduce triaging labels to indicate priority and status of community pull requests.
 
 ---
 
