@@ -15,7 +15,7 @@ The team rates the maintainability of the Streamlit project as **5 out of 5**, r
 
 ---
 
-### 📚 Documentation — **5/5**
+### Documentation — **5/5**
 
 **Assessment:**  
 The documentation is thorough and up-to-date, making the project setup smooth and efficient despite the project's scale. Clear guides and structured content enabled fast onboarding and productive contribution early on.
@@ -30,7 +30,7 @@ The documentation is thorough and up-to-date, making the project setup smooth an
 
 ---
 
-### 🧑‍💻 Source Code Quality — **5/5**
+### 🧑Source Code Quality — **5/5**
 
 **Assessment:**  
 The source code is exceptionally well-maintained. Consistent coding standards, automated linting and formatting, and thorough code review practices ensure high code quality and easy maintainability.
@@ -42,7 +42,7 @@ The source code is exceptionally well-maintained. Consistent coding standards, a
 
 ---
 
-### 🌍 Community Support — **4.5/5**
+### Community Support — **4.5/5**
 
 **Assessment:**  
 Community support was a major strength in the project experience. Most interactions were constructive, responsive, and solution-oriented, aiding quick resolution of issues. However, occasional delays in feedback slightly hindered progress.
@@ -57,7 +57,7 @@ Community support was a major strength in the project experience. Most interacti
 
 ---
 
-### 🔧 Overall Summary
+### Overall Summary
 
 The Streamlit project demonstrates **excellent maintainability**, supported by high-quality documentation, a clean and scalable codebase, and strong community engagement. These qualities significantly reduced the cost and effort of implementing new features and resolving issues.
 
