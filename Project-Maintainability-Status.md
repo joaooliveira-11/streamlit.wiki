@@ -13,8 +13,6 @@ The community support was one of the main advantages while interacting with the 
 
 The team rates the maintainability of the Streamlit project as **5 out of 5**, reflecting a highly positive experience in extending and interacting with the codebase. Features were straightforward to implement and are currently undergoing final validation before merging, demonstrating a well-structured development and review pipeline.
 
----
-
 ### Documentation — **5/5**
 
 **Assessment:**  
@@ -28,9 +26,7 @@ The documentation is thorough and up-to-date, making the project setup smooth an
 **Suggestions for Improvement:**
 - Add more diagrams or architecture overviews to support deeper understanding of internal modules.
 
----
-
-### 🧑Source Code Quality — **5/5**
+### Source Code Quality — **5/5**
 
 **Assessment:**  
 The source code is exceptionally well-maintained. Consistent coding standards, automated linting and formatting, and thorough code review practices ensure high code quality and easy maintainability.
@@ -39,8 +35,6 @@ The source code is exceptionally well-maintained. Consistent coding standards, a
 - Highly readable codebase with good comments.
 - Strong adherence to formatting and best practices enforced via automation.
 - Modular structure facilitates easy feature addition and debugging.
-
----
 
 ### Community Support — **4.5/5**
 
@@ -54,8 +48,6 @@ Community support was a major strength in the project experience. Most interacti
 **Suggestions for Improvement:**
 - Establish clearer response expectations for pending discussions.
 - Introduce triaging labels to indicate priority and status of community pull requests.
-
----
 
 ### Overall Summary
 
