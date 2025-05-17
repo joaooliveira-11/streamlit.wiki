@@ -8,7 +8,6 @@ The community support was one of the main advantages while interacting with the 
 ----
 
 ## Maintainability Assessment of the Streamlit Project
-
 ### Overall Maintainability Rating: **5 (Likert Scale)**
 
 The team rates the maintainability of the Streamlit project as **5 out of 5**, reflecting a highly positive experience in extending and interacting with the codebase. Features were straightforward to implement and are currently undergoing final validation before merging, demonstrating a well-structured development and review pipeline.
