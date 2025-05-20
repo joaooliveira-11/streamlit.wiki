@@ -1,6 +1,6 @@
 ## Maintainability Evaluation
 
-The team evaluates the maintainability status of the project with a score of 5. Features were easy to add and are currently in a pre-merging status, going through the final checks in the development process.
+The team evaluates the maintainability status of the project with a score of 5 out of 5. Features were easy to add and are currently in a pre-merging status, going through the final checks in the development process.
 ### Project Setup and Documentation
 
 The documentation was helpful, and the project setup proved to be fast and efficient — even for a large-scale project with a broad codebase.
